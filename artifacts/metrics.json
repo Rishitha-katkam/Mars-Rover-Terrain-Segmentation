@@ -1,0 +1,14 @@
+{
+  "iou_per_class": {
+    "soil": 0.7869208719418705,
+    "bedrock": 0.8253081555693139,
+    "sand": 0.18429246915004036,
+    "big rock": 0.35833486154410416
+  },
+  "mean_iou": 0.5387140895513323,
+  "pixel_accuracy": 0.8421565064759645,
+  "training_samples": 84,
+  "validation_samples": 18,
+  "test_samples": 18,
+  "epochs": 10
+}

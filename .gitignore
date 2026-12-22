@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Ignore artifacts except trained model and results
+artifacts/*
+!artifacts/
+!artifacts/model.pt
+!artifacts/metrics.json
+!artifacts/confusion_matrix.png
+
+# Virtual environment
+venv/
+.env

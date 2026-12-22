@@ -1,0 +1,10 @@
+torch
+torchvision
+datasets
+segmentation-models-pytorch
+numpy
+Pillow
+matplotlib
+scikit-learn
+gradio
+tqdm
